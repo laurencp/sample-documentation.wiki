@@ -1,3 +1,8 @@
+# Table of Contents
+1. [My document heading](#My-document-heading)
+2. [A sub-heading](#A-sub-heading)
+
+
 # My document heading
 ## A sub-heading
 Document body text.
